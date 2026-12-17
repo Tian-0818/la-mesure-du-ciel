@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101116">
+<title>天空的刻度 · La mesure du ciel | Tian BU</title>
+<meta name="description" content="一部关于埃菲尔铁塔与巴黎四季的 Blender 建筑短片。在线观看全片，探索 18 个镜头，从空白网格走进巴黎的晨光。">
+<meta property="og:title" content="天空的刻度 · La mesure du ciel">
+<meta property="og:description" content="埃菲尔铁塔的四季。一部由 Tian BU 制作的 Blender 建筑短片。">
+<meta property="og:type" content="video.movie">
+<meta property="og:url" content="https://tian-0818.github.io/la-mesure-du-ciel/">
+<meta property="og:image" content="https://tian-0818.github.io/la-mesure-du-ciel/media/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="tower.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/han.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/view-0.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script src="film.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+<symbol id="right" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4q0-1.6 1.5-.8L21 11q1.5 1 0 2L7.5 20.8Q6 21.6 6 20z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+</svg>
+<main>
+<section class="hero" id="film" aria-labelledby="title">
+  <div class="backdrop" aria-hidden="true"><img src="media/view-0.webp" class="view active" fetchpriority="high" alt=""></div>
+  <header>
+    <a class="brand" href="#film" aria-label="Tian BU 影片首页"><img src="tower.svg" alt="">TIAN BU</a>
+    <nav aria-label="主要导航">
+      <a href="#film" class="selected">影片</a><a href="#shots">镜头索引</a><a href="#making">幕后</a>
+      <a class="external" href="https://tian-0818.github.io/paris-walk/">Paris Walk <svg><use href="#out"/></svg></a>
+    </nav>
+  </header>
+  <div class="mast">
+    <div class="eyebrow"><span class="ray"></span> 巴黎 · 埃菲尔铁塔</div>
+    <h1 id="title">天空的刻度</h1>
+    <div class="french" lang="fr">La mesure du ciel</div>
+    <a class="watch" id="watch" href="media/film-1920.mp4" aria-label="播放完整影片《天空的刻度》" aria-haspopup="dialog">
+      <span class="disc"><svg><use href="#play"/></svg></span>
+      <span>播放正片</span><span class="runtime">01:19</span>
+    </a>
+  </div>
+  <div class="heroFoot">
+    <a class="explore" href="#shots"><svg><use href="#right"/></svg>探索镜头</a>
+    <div class="selectors" aria-label="封面选帧" role="group">
+      <span class="viewName" aria-live="polite">云上</span>
+      <div class="thumbs"></div>
+    </div>
+  </div>
+</section>
+<section id="shots" aria-labelledby="shotsTitle">
+  <div class="heading">
+    <div><p class="kicker" lang="fr">Séquences</p><h2 id="shotsTitle">镜头索引</h2></div>
+    <div class="controls"><button id="grid" aria-controls="reel" aria-expanded="false"><svg viewBox="0 0 20 20"><path d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM12 12h6v6h-6z"/></svg><span>全部 18 镜</span></button>
+    <div class="arrows"><button aria-label="上一组镜头" class="prev"><svg><use href="#right"/></svg></button><button aria-label="下一组镜头" class="next"><svg><use href="#right"/></svg></button></div></div>
+  </div>
+  <div class="reel" id="reel"></div>
+  <div class="reelFoot"><span>点击画面，从该镜头开始播放</span><span class="progress"><i></i></span><span class="count">01 / 18</span></div>
+</section>
+<section id="making" aria-labelledby="makeTitle">
+  <div class="notes">
+    <p class="kicker" lang="fr">Dans les coulisses</p>
+    <h2 id="makeTitle">从网格到晨光</h2>
+    <p>四座塔脚从空白网格中升起，钢梁一层层合拢。第九秒，Blender 的灰色视口让位给巴黎的清晨。</p>
+    <p>从广场到天线尖端，铁塔高 330 米。模型以米为单位搭建，参照历史图纸与法国 IGN 激光点云校准。城市立面、行人与天气按镜头需要重建。</p>
+    <button class="creditsLink" aria-haspopup="dialog">影片信息与署名 <svg><use href="#right"/></svg></button>
+  </div>
+  <figure>
+    <div class="compare">
+      <img src="media/after.webp" alt="晨光中的铁塔与巴黎街区" loading="lazy" width="1920" height="960">
+      <img class="before" src="media/before.webp" alt="同一机位的 Blender 灰色模型" loading="lazy" width="1920" height="960">
+      <span class="divider"><i><svg viewBox="0 0 30 20"><path d="m9 4-6 6 6 6m12-12 6 6-6 6"/></svg></i></span>
+      <input type="range" min="0" max="100" value="50" aria-label="拖动对比 Blender 模型与渲染成片">
+    </div>
+    <figcaption><span>Blender 视口</span><span>渲染成片</span></figcaption>
+  </figure>
+</section>
+</main>
+<footer><span>© Tian BU</span><a href="https://tian-0818.github.io/paris-walk/">上一部作品　<i>Paris Walk</i> <svg><use href="#out"/></svg></a><a href="#film" aria-label="回到片首">回到片首 <svg><use href="#right"/></svg></a></footer>
+<dialog id="player" aria-label="天空的刻度放映厅">
+  <div class="cinema">
+    <div class="bar"><span>天空的刻度</span>
+      <div class="quality" role="group" aria-label="播放清晰度"><button data-size="1280">流畅</button><button data-size="1920">高清</button></div>
+      <button class="close" aria-label="关闭播放器"><svg><use href="#x"/></svg></button>
+    </div>
+    <video controls playsinline preload="none" poster="media/view-0.webp" aria-label="天空的刻度，配乐与环境声，无对白"></video>
+    <div class="bar bottom"><span class="chapter"></span><span class="message" role="status"></span>
+      <button class="prev" aria-label="上一镜"><svg><use href="#right"/></svg></button>
+      <button class="next" aria-label="下一镜"><svg><use href="#right"/></svg></button>
+    </div>
+    <a class="fallback" hidden href="media/film-1280.mp4">直接打开流畅版影片</a>
+  </div>
+</dialog>
+<dialog id="credits" aria-labelledby="aboutTitle">
+  <button class="close" aria-label="关闭影片信息"><svg><use href="#x"/></svg></button>
+  <p class="kicker" lang="fr">La mesure du ciel</p><h2 id="aboutTitle">天空的刻度</h2>
+  <p>一部由 Tian BU 制作的 Blender 建筑短片。18 个镜头沿着塔身攀升，从春日的樱花、夏季的雷雨，到秋叶的倒影与雪后的巴黎。</p>
+  <dl><dt>原片</dt><dd>3840 × 1920 · 24 fps · 78.75 秒</dd>
+  <dt>放映</dt><dd>1920 × 960 或 1280 × 640 · 立体声</dd>
+  <dt>声音</dt><dd>原创管弦乐与环境录音，无对白</dd>
+  <dt>光线提示</dt><dd>约 44 秒处有雷电，75 秒处灯光扫向镜头。</dd></dl>
+  <p>测绘与城市数据来自 IGN、Ville de Paris 和 © OpenStreetMap contributors。音乐厅混响采自 OpenAIR 的 Usina del Arte Symphony Hall。</p>
+  <a href="https://github.com/Tian-0818/la-mesure-du-ciel/blob/main/CREDITS.md" target="_blank" rel="noopener">完整素材来源与许可 <svg><use href="#out"/></svg></a>
+</dialog>
+</body></html>
