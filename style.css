@@ -127,7 +127,7 @@ video{width:100%;aspect-ratio:2;background:#000;object-fit:contain;max-height:10
   .shot:hover img{transform:scale(1.05);opacity:.62}
   .shot:hover .still svg{opacity:1;transform:translate(-50%,-50%)}
 }
-@media(min-aspect-ratio:2/1){
+@media(min-aspect-ratio:2/1) and (min-width:1051px){
   .view{width:93%;left:10%;object-position:center 25%}
   .view[data-index="4"]{object-position:center 24%}
   .hero{min-height:max(49vw,100svh)}
@@ -199,6 +199,7 @@ video{width:100%;aspect-ratio:2;background:#000;object-fit:contain;max-height:10
 }
 @media(max-height:550px) and (orientation:landscape){
   .hero{min-height:max(390px,100svh)}
+  .view,.view[data-index="4"]{width:100%;left:8%;object-position:center 25%;mask-image:linear-gradient(to right,transparent,#000 22%)}
   header{height:56px}
   .brand img{width:25px}
   .mast{padding:5px 0;margin-top:12px;align-self:center}
